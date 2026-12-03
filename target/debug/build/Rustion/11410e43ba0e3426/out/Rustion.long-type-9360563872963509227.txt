@@ -1,0 +1,1 @@
+Result<Map<ReadDir, {closure@src/func.rs:11:23: 11:26}>, std::io::Error>

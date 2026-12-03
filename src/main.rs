@@ -2,7 +2,7 @@
 
 use macroquad::prelude::*;
 mod func;
-use func::menu;
+use func::*;
 
 // Window config
 
@@ -43,7 +43,7 @@ async fn main() {
 
         draw_rectangle(0.0, 35.0, sw, 2.0, WHITE);
 
-        menu::list_func(35.0, 70.0, 0.0, sw, sh);
+        list_func(35.0, 70.0, 0.0, sw, sh, arial.clone());
 
         next_frame().await;
 
