@@ -22,6 +22,10 @@ pub fn window_conf() -> Conf {
 async fn main() {
     let mut sw = screen_width();
     let mut sh = screen_height();
+
+    println!("scrnX {}", sw);
+    println!("scrny {}", sh);
+
     let arial = load_ttf_font("assets/Arial.ttf").await.unwrap();
 
     loop {
@@ -39,12 +43,11 @@ async fn main() {
 
         draw_rectangle(0.0, 35.0, sw, 2.0, WHITE);
 
-        menu::list_func();
+        menu::list_func(35.0, 70.0, 0.0, sw, sh);
 
         next_frame().await;
 
         sw = screen_width();
         sh = screen_height();
- 
    }
 }
