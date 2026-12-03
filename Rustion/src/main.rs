@@ -1,9 +1,12 @@
+// src/main.rs
 
 use macroquad::prelude::*;
+mod func;
+use func::menu;
 
 // Window config
 
-fn window_conf() -> Conf {
+pub fn window_conf() -> Conf {
     Conf {
         window_title: "Rustion Engine".to_owned(),
         platform: miniquad::conf::Platform {
@@ -35,6 +38,8 @@ async fn main() {
                                                             });
 
         draw_rectangle(0.0, 35.0, sw, 2.0, WHITE);
+
+        menu::list_func();
 
         next_frame().await;
 
